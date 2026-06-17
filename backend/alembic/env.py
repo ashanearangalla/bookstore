@@ -13,6 +13,7 @@ from app.database import Base
 
 from app.models.book import Book 
 from app.models.category import Category
+from app.models.user import User
 
 # Import all your models here so Alembic can detect them
 # from app.models import User, Product  # <-- add yours

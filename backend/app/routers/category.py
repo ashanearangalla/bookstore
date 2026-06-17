@@ -7,9 +7,14 @@ from app.database import get_db
 from app.models.category import Category
 from app.schemas.category import CategoryCreate, CategoryResponse
 
+# app/routers/book.py
+from app.auth.auth import get_current_user
+from app.models.user import User
+
 router = APIRouter(
-    prefix="/categories",
-    tags=["Categories"]
+    prefix="/books",
+    tags=["Books"],
+    dependencies=[Depends(get_current_user)]  # ← all book routes require login
 )
 
 
