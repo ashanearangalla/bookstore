@@ -1,5 +1,4 @@
 # app/schemas/book.py
-
 from pydantic import BaseModel
 
 
@@ -10,6 +9,8 @@ class BookCreate(BaseModel):
     price: float
     stock: int
     category_id: int | None = None
+    front_image_url: str | None = None
+    back_image_url: str | None = None
 
 
 class BookResponse(BaseModel):
@@ -20,6 +21,8 @@ class BookResponse(BaseModel):
     price: float
     stock: int
     category_id: int | None = None
+    front_image_url: str | None = None
+    back_image_url: str | None = None
 
     class Config:
         from_attributes = True

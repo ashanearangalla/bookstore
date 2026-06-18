@@ -14,6 +14,8 @@ class Book(Base):
     description = Column(String(1000), nullable=True)
     price = Column(Float, nullable=False)
     stock = Column(Integer, nullable=False)
+    front_image_url = Column(String(500), nullable=True)  # ← blob URL
+    back_image_url = Column(String(500), nullable=True)   # ← blob URL
 
     category_id = Column(
         Integer,
